@@ -1,4 +1,5 @@
 <template>
+  <NuxtLink :to="recipe.path" class="recipe-card__link">
   <article class="recipe-card">
     <img class="recipe-card__image" :src="recipe.image" :alt="recipe.title" />
     <header>
@@ -23,6 +24,7 @@
       </dl>
     </footer>
   </article>
+  </NuxtLink>
 </template>
 
 <script setup lang="ts">
@@ -71,6 +73,19 @@ defineProps<{
       color: var(--color-text-default);
       margin: 0;
     }
+  }
+
+  &__link {
+    text-decoration: none;
+    color: inherit;
+
+    &:hover .recipe-card {
+      border-color: var(--color-action-primary);
+    }
+      &:focus-visible {
+    outline: var(--border-focus-ring-width) solid var(--color-focus-ring);
+    outline-offset: var(--border-focus-ring-offset);
+  }
   }
 }
 </style>
