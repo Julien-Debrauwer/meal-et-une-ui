@@ -1,0 +1,55 @@
+{
+  "color": {
+    "surface": {
+      "default":  { "$value": "{color.neutral.50}",  "$type": "color" },
+      "elevated": { "$value": "{color.neutral.0}",   "$type": "color" },
+      "sunken":   { "$value": "{color.neutral.100}", "$type": "color" }
+    },
+    "text": {
+      "default":  { "$value": "{color.neutral.900}", "$type": "color" },
+      "muted":    { "$value": "{color.neutral.500}", "$type": "color" },
+      "inverted": { "$value": "{color.neutral.0}",   "$type": "color" }
+    },
+    "border": {
+      "default":  { "$value": "{color.neutral.300}", "$type": "color" },
+      "strong":   { "$value": "{color.neutral.500}", "$type": "color" }
+    },
+    "action": {
+      "primary":       { "$value": "{color.red.500}", "$type": "color" },
+      "primary-hover": { "$value": "{color.red.700}", "$type": "color" }
+    },
+    "feedback": {
+      "success": { "$value": "{color.green.500}", "$type": "color" },
+      "warning": { "$value": "{color.amber.500}", "$type": "color" },
+      "danger":  { "$value": "{color.red.500}",   "$type": "color" }
+    },
+    "ingredient": {
+      "available": { "$value": "{color.green.500}", "$type": "color" },
+      "missing":   { "$value": "{color.neutral.300}", "$type": "color" }
+    },
+    "focus": {
+      "ring": { "$value": "{color.blue.500}", "$type": "color" }
+    }
+  },
+  "space": {
+    "component": {
+      "padding-sm": { "$value": "{space.2}", "$type": "dimension" },
+      "padding-md": { "$value": "{space.3}", "$type": "dimension" },
+      "padding-lg": { "$value": "{space.4}", "$type": "dimension" }
+    },
+    "layout": {
+      "gap-sm": { "$value": "{space.4}", "$type": "dimension" },
+      "gap-md": { "$value": "{space.6}", "$type": "dimension" },
+      "gap-lg": { "$value": "{space.8}", "$type": "dimension" }
+    }
+  },
+  "border": {
+    "focus-ring": {
+      "width":  { "$value": "{border-width.2}", "$type": "dimension" },
+      "offset": { "$value": "{border-width.2}", "$type": "dimension" }
+    }
+  },
+  "radius": {
+    "control": { "$value": "{radius.md}", "$type": "dimension" }
+  }
+}

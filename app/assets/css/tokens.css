@@ -1,0 +1,73 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-red-50: #fef2f2;
+  --color-red-100: #fee2e2;
+  --color-red-500: #ef4444;
+  --color-red-700: #b91c1c;
+  --color-red-900: #7f1d1d;
+  --color-blue-500: #3b82f6;
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-500: #22c55e;
+  --color-green-700: #15803d;
+  --color-green-900: #14532d;
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c7;
+  --color-amber-500: #f59e0b;
+  --color-amber-700: #b45309;
+  --color-amber-900: #78350f;
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #fafaf9;
+  --color-neutral-100: #f5f5f4;
+  --color-neutral-300: #d6d3d1;
+  --color-neutral-500: #78716c;
+  --color-neutral-700: #44403c;
+  --color-neutral-900: #1c1917;
+  --color-neutral-1000: #000000;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-4: 4px;
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  --color-focus-ring: var(--color-blue-500);
+  --color-surface-default: var(--color-neutral-50);
+  --color-surface-elevated: var(--color-neutral-0);
+  --color-surface-sunken: var(--color-neutral-100);
+  --color-text-default: var(--color-neutral-900);
+  --color-text-muted: var(--color-neutral-500);
+  --color-text-inverted: var(--color-neutral-0);
+  --color-border-default: var(--color-neutral-300);
+  --color-border-strong: var(--color-neutral-500);
+  --color-action-primary: var(--color-red-500);
+  --color-action-primary-hover: var(--color-red-700);
+  --color-feedback-success: var(--color-green-500);
+  --color-feedback-warning: var(--color-amber-500);
+  --color-feedback-danger: var(--color-red-500);
+  --color-ingredient-available: var(--color-green-500);
+  --color-ingredient-missing: var(--color-neutral-300);
+  --space-component-padding-sm: var(--space-2);
+  --space-component-padding-md: var(--space-3);
+  --space-component-padding-lg: var(--space-4);
+  --space-layout-gap-sm: var(--space-4);
+  --space-layout-gap-md: var(--space-6);
+  --space-layout-gap-lg: var(--space-8);
+  --radius-control: var(--radius-md);
+  --border-focus-ring-width: var(--border-width-2);
+  --border-focus-ring-offset: var(--border-width-2);
+}
