@@ -50,6 +50,7 @@
     }
   },
   "radius": {
-    "control": { "$value": "{radius.md}", "$type": "dimension" }
+    "control": { "$value": "{radius.md}", "$type": "dimension" },
+    "surface": { "$value": "{radius.lg}", "$type": "dimension" }
   }
 }

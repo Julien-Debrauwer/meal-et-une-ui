@@ -68,6 +68,7 @@
   --space-layout-gap-md: var(--space-6);
   --space-layout-gap-lg: var(--space-8);
   --radius-control: var(--radius-md);
+  --radius-surface: var(--radius-lg);
   --border-focus-ring-width: var(--border-width-2);
   --border-focus-ring-offset: var(--border-width-2);
 }
