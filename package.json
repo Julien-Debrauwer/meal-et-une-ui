@@ -7,6 +7,7 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "format": "prettier --write .",
     "tokens:build": "style-dictionary build --config style-dictionary.config.js"
   },
   "dependencies": {
@@ -17,6 +18,7 @@
     "vue-router": "^5.0.7"
   },
   "devDependencies": {
+    "prettier": "^3.8.3",
     "style-dictionary": "^5.4.1"
   }
 }

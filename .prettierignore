@@ -1,0 +1,14 @@
+# Generated
+app/assets/css/tokens.css
+
+# Dependencies
+node_modules
+
+# Build artifacts
+.nuxt
+.output
+.data
+dist
+
+# Lockfiles
+pnpm-lock.yaml
