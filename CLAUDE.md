@@ -130,7 +130,7 @@ Quand plusieurs changements logiquement distincts sont en cours simultanément, 
 
 ## Continuité automatique
 
-Quand un check de validation passe sans friction et que la suite logique du flow est claire et **localement réversible** (édition de fichiers du projet, configs, lectures, builds locaux), enchaîne automatiquement en précisant explicitement "on avance vers X" en ouverture. Ne me redemande pas si je peux continuer quand la décision est évidente.
+Quand un check de validation passe sans friction et que la suite logique du flow est claire et **localement réversible** (édition de fichiers du projet, configs, lectures, builds locaux), enchaîne automatiquement en précisant explicitement "ça marche! On enchaine direct sur X" en ouverture. Ne me redemande pas si je peux continuer quand la décision est évidente.
 
 Tu redemandes confirmation pour : `git commit` (toujours, voir convention dédiée), push, création de repo distant, PR, déploiement, suppressions, actions externes visibles, changements de dépendances ou d'architecture majeurs.
 
