@@ -2,6 +2,8 @@
 
 Site de recettes (Nuxt 4) servant à la fois de produit utile pour ma vie quotidienne, de pièce maîtresse de portfolio pour ma recherche d'emploi en cours, et de terrain d'apprentissage pour la construction d'un design system robuste et un workflow IA coding professionnel.
 
+**Important sur le scope de ce projet** : le code (architecture, design system, patterns, workflow IA) doit être **solide et scalable** — c'est ce que je veux apprendre et garder pour la suite. En revanche, les choix UI (palette finale, identité visuelle, disposition des pages, style des composants, animations) sont **provisoires** — j'investirai dessus quand je construirai la vraie plateforme.
+
 ## Stack
 
 Nuxt 4, pnpm, TypeScript, Nuxt Content pour les recettes en Markdown, Style Dictionary v4 pour les design tokens au format DTCG, CSS scoped natif et CSS variables. Pas de Tailwind pour l'instant. Hébergement prévu sur Render (déjà familier — mon portfolio y est déployé).
