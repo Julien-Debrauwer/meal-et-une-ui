@@ -3,12 +3,10 @@ export default defineNuxtConfig({
   css: ['~/assets/css/tokens.css'],
   vite: {
     optimizeDeps: {
-      include: []
-    }
+      include: [],
+    },
   },
-  modules: [
-    '@nuxt/content',
-  ],
+  modules: ['@nuxt/content'],
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
 })

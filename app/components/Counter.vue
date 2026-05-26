@@ -2,12 +2,8 @@
   <div>
     <h3>Counter: {{ count }}</h3>
     <div class="counter">
-      <Button @click="increment">
-        Increment
-      </Button>
-      <Button @click="decrement">
-        Decrement
-      </Button>
+      <Button @click="increment"> Increment </Button>
+      <Button @click="decrement"> Decrement </Button>
     </div>
   </div>
 </template>
@@ -24,9 +20,9 @@ const decrement = () => {
 }
 </script>
 
-<style scoped> 
-  .counter {
-    display: flex;
-    gap: var(--space-layout-gap-md);
-  }
+<style scoped>
+.counter {
+  display: flex;
+  gap: var(--space-layout-gap-md);
+}
 </style>

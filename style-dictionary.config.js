@@ -9,10 +9,10 @@ export default {
           destination: 'tokens.css',
           format: 'css/variables',
           options: {
-            outputReferences: true
-          }
-        }
-      ]
-    }
-  }
-};
+            outputReferences: true,
+          },
+        },
+      ],
+    },
+  },
+}
