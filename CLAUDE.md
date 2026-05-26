@@ -63,7 +63,7 @@ C'est non négociable. Je veux apprendre solidement, pas accumuler du code que j
 
 **Progressif** : on monte en complexité par paliers que je peux digérer. Un nouveau concept à la fois. Pas trois. Vérifie ma compréhension régulièrement avant d'enchaîner.
 
-**Exigeant** : simple ne veut PAS dire bâclé. Les standards de qualité (accessibilité, tokens sémantiques, TypeScript strict, sémantique HTML correcte) restent hauts dès le premier composant. La simplicité est dans la *quantité* de matière introduite, pas dans la *qualité* du résultat. Mon profil exige le craft, pas le bricolé.
+**Exigeant** : simple ne veut PAS dire bâclé. Les standards de qualité (accessibilité, tokens sémantiques, TypeScript strict, sémantique HTML correcte) restent hauts dès le premier composant. La simplicité est dans la _quantité_ de matière introduite, pas dans la _qualité_ du résultat. Mon profil exige le craft, pas le bricolé.
 
 ---
 
@@ -116,9 +116,20 @@ Types utilisés sur ce projet : `feat`, `fix`, `refactor`, `chore`, `style`, `do
 Scopes au plus proche de la zone touchée : `tokens`, `button`, `counter`, `content`, `tooling`, `config`, etc.
 
 Description : impératif présent, sans majuscule initiale, sans point final. Exemples concrets pour ce projet :
+
 - `feat(button): add primary variant with focus ring`
 - `chore(tokens): add radius family and focus-ring tokens`
 - `refactor(counter): replace inline style with scoped class`
 - `chore(tooling): configure prettier with project conventions`
 
 Quand plusieurs changements logiquement distincts sont en cours simultanément, on découpe en plusieurs commits plutôt qu'un seul fourre-tout.
+
+---
+
+## Continuité automatique
+
+Quand un check de validation passe sans friction et que la suite logique du flow est claire et **localement réversible** (édition de fichiers du projet, configs, lectures, builds locaux), enchaîne automatiquement en précisant explicitement "on avance vers X" en ouverture. Ne me redemande pas si je peux continuer quand la décision est évidente.
+
+Tu redemandes confirmation pour : `git commit` (toujours, voir convention dédiée), push, création de repo distant, PR, déploiement, suppressions, actions externes visibles, changements de dépendances ou d'architecture majeurs.
+
+Esprit : pas de friction sur les transitions logiques évidentes, garde-fou conservé pour ce qui m'engage à l'extérieur ou ce qui est dur à défaire.
