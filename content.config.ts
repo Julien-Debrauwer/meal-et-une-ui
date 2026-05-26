@@ -6,5 +6,9 @@ export default defineContentConfig({
       type: 'page',
       source: '**',
     }),
+    recipes: defineCollection({
+      type: 'page',
+      source: 'recettes/**',
+    }),
   },
 })
